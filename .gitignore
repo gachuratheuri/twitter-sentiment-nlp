@@ -17,3 +17,6 @@ venv.bak/
 
 # Dataset files
 tweet_product_company.csv
+
+# Scripts
+scripts/
